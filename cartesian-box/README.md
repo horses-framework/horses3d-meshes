@@ -14,7 +14,11 @@ this directory; the CI generates them when it needs them.
   `235 x 235 x 1 = 55225` hexahedra).
 - Polynomial/geometrical order: 1 (linear, straight-sided hexahedra).
 - Mesh format: GMSH, MSH 2.2 ASCII (`.msh`).
-- HORSES3D test case using the mesh: TODO
+- HORSES3D test cases using the mesh:
+  - `AddOns/MeshInterpolation`: `4 3 2` and `3 2 1` elements on `[0, 1] x [0, 2] x [0, 3]`.
+  - `Acoustic/HeterogeneousInterface`: `12 6 1` elements on
+    `[-1, 1] x [-0.5, 0.5] x [0, 0.2]` (`NX` even, so that the material interface
+    `x = 0` lies on element faces).
 - Reference or source: none (simple analytical geometry).
 
 ## Boundary names
