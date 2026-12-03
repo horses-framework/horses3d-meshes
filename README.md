@@ -44,6 +44,7 @@ manageable as the mesh collection grows.
 - `lid-driven-cavity/`
 - `naca0012/`
 - `rotary-periodic/`
+- `srf-blade/`
 - `taylor-green-vortex/`
 
 Each case directory currently includes a small `README.md` checklist template

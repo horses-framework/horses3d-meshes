@@ -11,7 +11,8 @@ directory; they are generated on the fly by the Python script.
 - Number of elements: `24 x 24 x 1 = 576` hexahedra.
 - Polynomial/geometrical order: 1 (linear, straight-sided hexahedra).
 - Mesh format: GMSH, MSH 4.1 (`.msh`).
-- HORSES3D test case using the mesh: `Euler/IsentropicVortex` (horses3d-gpu).
+- HORSES3D test cases using the mesh: `Euler/IsentropicVortex` (horses3d-gpu)
+  and `Euler/IsentropicVortexSRF` (in a single rotating reference frame).
 - Reference or source: none (simple analytical geometry).
 
 ## Boundary names

@@ -12,9 +12,10 @@ Python script.
 - Number of elements: `5 x 16 x 30 = 2400` hexahedra.
 - Polynomial/geometrical order: 3 (`Mesh.ElementOrder = 3`).
 - Mesh format: GMSH, MSH 4.1 (`.msh`).
-- HORSES3D test case using the mesh: `NavierStokes/RotaryPeriodic`
+- HORSES3D test cases using the mesh: `NavierStokes/RotaryPeriodic`
   (`periodic enabled = .true.`, rotation axis `[1, 0, 0]`, `sidea` and `sideb`
-  coupled as Periodic boundaries).
+  coupled as Periodic boundaries) and `NavierStokes/SRFPeriodic` (the same,
+  in a single rotating reference frame).
 - Reference or source: none (simple analytical geometry).
 
 ## Boundary names
