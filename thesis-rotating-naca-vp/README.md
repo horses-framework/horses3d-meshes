@@ -4,7 +4,7 @@
 - Number of elements: see Files
 - Polynomial/geometrical order: see Files
 - Mesh format: GMSH (.msh 4.1) volume mesh, STL surface for the immersed boundary
-- HORSES3D test case using the mesh: `Solver/test/THESIS/RotatingNACAVP (rotatingnaca.control)`
+- HORSES3D test case using the mesh: `Solver/test/NavierStokes/RotatingNACAVP (rotatingnaca.control)`
 - Reference or source: TODO
 
 ## Files

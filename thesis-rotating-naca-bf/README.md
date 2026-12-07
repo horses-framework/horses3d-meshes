@@ -4,7 +4,7 @@
 - Number of elements: see Files
 - Polynomial/geometrical order: see Files
 - Mesh format: GMSH (.msh 4.1) volume mesh
-- HORSES3D test case using the mesh: `Solver/test/THESIS/RotatingNACABF (rotatingnaca.control)`
+- HORSES3D test case using the mesh: `Solver/test/NavierStokes/RotatingNACABF (rotatingnaca.control)`
 - Reference or source: TODO
 
 ## Files
