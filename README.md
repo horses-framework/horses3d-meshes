@@ -30,7 +30,7 @@ Whenever possible, each case should include information about:
 
 ## Git LFS
 
-Binary HDF5 meshes should be stored with Git LFS to keep repository history
+Binary HDF5 meshes, Gmsh `.msh` meshes and STL surfaces should be stored with Git LFS to keep repository history
 manageable as the mesh collection grows.
 
 ## Initial layout
@@ -46,6 +46,12 @@ manageable as the mesh collection grows.
 - `rotary-periodic/`
 - `srf-blade/`
 - `taylor-green-vortex/`
+- `fsi-ib-ht4d/`
+- `fsi-ib-rigid-beam/`
+- `thesis-cylinder-vp/`
+- `thesis-moving-naca-vp/`
+- `thesis-rotating-naca-bf/`
+- `thesis-rotating-naca-vp/`
 
 Each case directory currently includes a small `README.md` checklist template
 with `TODO` placeholders for provenance and mesh generation details.
