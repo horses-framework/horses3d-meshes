@@ -48,6 +48,7 @@ manageable as the mesh collection grows.
 - `taylor-green-vortex/`
 - `fsi-ib-ht4d/`
 - `fsi-ib-rigid-beam/`
+- `ibm-cylinder/`
 - `thesis-cylinder-vp/`
 - `thesis-moving-naca-vp/`
 - `thesis-rotating-naca-bf/`
