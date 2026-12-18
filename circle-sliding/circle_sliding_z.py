@@ -7,7 +7,7 @@ bounding box of the domain, so they do not depend on the entity numbering of
 a particular gmsh version.
 
 Usage (from the MESH directory):
-    python3 circle_sliding_z.py [-o circle_sliding_z.msh]
+    python3 circle_sliding_z.py [-o circle_sliding_z.msh] [--order N]
 """
 import argparse
 import os
@@ -19,6 +19,8 @@ here = os.path.dirname(os.path.abspath(__file__))
 parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
 parser.add_argument("-o", "--output", default=os.path.join(here, "circle_sliding_z.msh"),
                     help="output mesh file (default: circle_sliding_z.msh next to this script)")
+parser.add_argument("--order", type=int, default=4,
+                    help="geometrical order of the elements (default: 4, curved circles)")
 args = parser.parse_args()
 
 gmsh.initialize()
@@ -59,6 +61,7 @@ gmsh.model.addPhysicalGroup(3, [tag for (_, tag) in gmsh.model.getEntities(3)],
                             tag=len(boundaries) + 1, name="fluid")
 
 gmsh.model.mesh.generate(3)
+gmsh.model.mesh.setOrder(args.order)
 gmsh.option.setNumber("Mesh.MshFileVersion", 4.1)
 gmsh.write(args.output)
 gmsh.finalize()

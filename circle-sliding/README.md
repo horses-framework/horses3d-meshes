@@ -23,8 +23,18 @@ directory; they are generated on the fly by the Python scripts.
   These parameters (`inner_radius`, `middle_radius`, `second_radius`,
   `quad_corner`, `NPointsRadial`, `RadialProgression`, `NPointsCircle`) are
   set at the top of the `.geo` files.
-- Number of elements: 4240 hexahedra (8562 nodes), one element thick.
-- Polynomial/geometrical order: 1 (linear, straight-sided hexahedra).
+- Number of elements: 4240 hexahedra, one element thick (340005 nodes at
+  order 4, 8562 at order 1).
+- Polynomial/geometrical order: 4 by default (125-node hexahedra), so the
+  circles `r = 1.8` (the sliding interface) and `r = 2.5` are curved and
+  every face node on them lies on the circle. Elements away from the circles
+  stay straight-sided. `--order 1` gives the previous linear mesh.
+
+  With straight-sided faces the interface is a polygon: once the rotor turns
+  by part of a sector, its faces no longer lie on the stator faces, a uniform
+  flow is not preserved and mass is not conserved. The curved interface
+  avoids this. Each run is costlier, because horses3d rebuilds the curved
+  geometry of the rotating elements at every Runge-Kutta stage.
 - Mesh format: GMSH, MSH 4.1 (`.msh`).
 - HORSES3D test case using the mesh: `DensityPulse_Sliding` (rotation axis
   along `z`).
@@ -63,9 +73,9 @@ faces normal to the rotation axis.
 Requirements: Python 3 and the Gmsh Python API (`pip install gmsh`).
 
 ```bash
-python3 circle_sliding_z.py [-o circle_sliding_z.msh]
-python3 circle_sliding_x.py [-o circle_sliding_x.msh]
-python3 circle_sliding_y.py [-o circle_sliding_y.msh]
+python3 circle_sliding_z.py [-o circle_sliding_z.msh] [--order N]
+python3 circle_sliding_x.py [-o circle_sliding_x.msh] [--order N]
+python3 circle_sliding_y.py [-o circle_sliding_y.msh] [--order N]
 ```
 
 Use the Python scripts rather than meshing the `.geo` files directly. The
