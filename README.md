@@ -40,6 +40,7 @@ manageable as the mesh collection grows.
 - `channel-flow/`
 - `circle-sliding/`
 - `cylinder/`
+- `flat-plate/`
 - `isentropic-vortex/`
 - `lid-driven-cavity/`
 - `naca0012/`
